@@ -104,5 +104,9 @@ namespace Patients.Repositry
            _context.patients.Remove(patient);
             return await Save();
         }
+        public async Task<int> GetPatientCount()
+        {
+            return await _context.patients.CountAsync();
+        }
     }
 }
